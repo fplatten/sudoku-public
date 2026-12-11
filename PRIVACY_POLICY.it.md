@@ -25,6 +25,10 @@ L'app non invia mai queste informazioni da nessuna parte. Disinstallando l'app o
 
 Se hai attivato il backup di Android, Android può includere i dati dell'app nel backup del tuo dispositivo nel tuo account Google, così da poterli ripristinare su un nuovo dispositivo. Google gestisce questo backup secondo le impostazioni del tuo account Google. Lo sviluppatore non può vederlo né accedervi.
 
+## Acquisto
+
+L'app si acquista una sola volta su Google Play. Google Play gestisce il pagamento e lo sviluppatore non riceve i tuoi dati di pagamento. All'acquisto si applica l'[informativa sulla privacy di Google](https://policies.google.com/privacy).
+
 ## Autorizzazioni
 
 L'app non richiede l'accesso a Internet né alcuna autorizzazione che dia accesso a informazioni personali.

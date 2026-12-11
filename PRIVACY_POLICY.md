@@ -25,6 +25,10 @@ This information is never sent anywhere by the app. Uninstalling the app or clea
 
 If you have turned on Android backup, Android may include the app's data in your device backup in your Google account, so that it can be restored on a new device. Google handles this backup under your Google account settings. The developer cannot see or access it.
 
+## Purchase
+
+The app is a one-time purchase on Google Play. Google Play handles the payment, and the developer does not receive your payment details. [Google's privacy policy](https://policies.google.com/privacy) applies to the purchase.
+
 ## Permissions
 
 The app does not request internet access or any permission that gives access to personal information.

@@ -25,6 +25,10 @@ O aplicativo nunca envia essas informações para lugar nenhum. Desinstalar o ap
 
 Se o backup do Android estiver ativado, o Android pode incluir os dados do aplicativo no backup do seu dispositivo na sua Conta do Google, para que possam ser restaurados em um novo dispositivo. O Google cuida desse backup de acordo com as configurações da sua Conta do Google. O desenvolvedor não pode ver nem acessar esse backup.
 
+## Compra
+
+O aplicativo é uma compra única no Google Play. O Google Play processa o pagamento, e o desenvolvedor não recebe seus dados de pagamento. A compra está sujeita à [Política de Privacidade do Google](https://policies.google.com/privacy).
+
 ## Permissões
 
 O aplicativo não solicita acesso à internet nem nenhuma permissão que dê acesso a informações pessoais.

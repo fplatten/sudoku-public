@@ -25,6 +25,10 @@ La aplicación nunca envía esta información a ningún sitio. Al desinstalar la
 
 Si tienes activada la copia de seguridad de Android, Android puede incluir los datos de la aplicación en la copia de seguridad de tu dispositivo en tu cuenta de Google, para poder restaurarlos en un dispositivo nuevo. Google gestiona esta copia según la configuración de tu cuenta de Google. El desarrollador no puede verla ni acceder a ella.
 
+## Compra
+
+La aplicación se compra una sola vez en Google Play. Google Play gestiona el pago y el desarrollador no recibe tus datos de pago. A la compra se aplica la [política de privacidad de Google](https://policies.google.com/privacy).
+
 ## Permisos
 
 La aplicación no solicita acceso a internet ni ningún permiso que dé acceso a información personal.

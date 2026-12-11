@@ -25,6 +25,10 @@ L'application n'envoie jamais ces informations nulle part. Désinstaller l'appli
 
 Si vous avez activé la sauvegarde Android, Android peut inclure les données de l'application dans la sauvegarde de votre appareil sur votre compte Google, afin de pouvoir les restaurer sur un nouvel appareil. Google gère cette sauvegarde selon les paramètres de votre compte Google. Le développeur ne peut ni la voir ni y accéder.
 
+## Achat
+
+L'application s'achète une seule fois sur Google Play. Google Play gère le paiement, et le développeur ne reçoit pas vos informations de paiement. L'achat est soumis aux [règles de confidentialité de Google](https://policies.google.com/privacy).
+
 ## Autorisations
 
 L'application ne demande pas l'accès à Internet ni aucune autorisation donnant accès à des informations personnelles.

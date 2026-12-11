@@ -25,6 +25,10 @@ Die App sendet diese Informationen niemals irgendwohin. Wenn du die App deinstal
 
 Wenn du die Android-Sicherung aktiviert hast, kann Android die Daten der App in die Sicherung deines Geräts in deinem Google-Konto aufnehmen, damit sie auf einem neuen Gerät wiederhergestellt werden können. Google verwaltet diese Sicherung gemäß den Einstellungen deines Google-Kontos. Der Entwickler kann sie weder einsehen noch darauf zugreifen.
 
+## Kauf
+
+Die App wird einmalig bei Google Play gekauft. Google Play wickelt die Zahlung ab, und der Entwickler erhält keine Zahlungsdaten von dir. Für den Kauf gilt die [Datenschutzerklärung von Google](https://policies.google.com/privacy).
+
 ## Berechtigungen
 
 Die App fordert keinen Internetzugriff und keine Berechtigung an, die Zugriff auf personenbezogene Informationen gibt.

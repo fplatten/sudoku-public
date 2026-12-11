@@ -25,6 +25,10 @@ E.L. Phant's Sudoku(이하 "앱")는 Android용 스도쿠 게임입니다. 이 �
 
 Android 백업을 켜 둔 경우, 새 기기에서 복원할 수 있도록 Android가 앱 데이터를 Google 계정의 기기 백업에 포함할 수 있습니다. 이 백업은 Google 계정 설정에 따라 Google이 관리하며, 개발자는 이를 보거나 접근할 수 없습니다.
 
+## 구매
+
+앱은 Google Play에서 한 번 구매하는 유료 앱입니다. 결제는 Google Play가 처리하며, 개발자는 사용자의 결제 정보를 받지 않습니다. 구매에는 [Google 개인정보처리방침](https://policies.google.com/privacy)이 적용됩니다.
+
 ## 권한
 
 앱은 인터넷 접근 권한이나 개인정보에 접근할 수 있는 어떤 권한도 요청하지 않습니다.
