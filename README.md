@@ -23,6 +23,9 @@ A Sudoku game for Android with 5,000 puzzles across five levels, from Easy to Di
     <td><img src="images/screenshots/05_solved.png" alt="Puzzle solved" width="260"></td>
     <td><img src="images/screenshots/06_stats.png" alt="Times and color themes" width="260"></td>
   </tr>
+  <tr>
+    <td><img src="images/screenshots/07_checkpoints.png" alt="Numbered checkpoints" width="260"></td>
+  </tr>
 </table>
 
 ## Privacy Policy
