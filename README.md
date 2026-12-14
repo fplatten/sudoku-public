@@ -2,7 +2,7 @@
 
 ![E.L. Phant's Sudoku](images/feature_graphic_1024x500.png)
 
-A Sudoku game for Android with 5,000 puzzles across five levels, from Easy to Diabolical. No ads, no accounts, and it works offline.
+A Sudoku game for Android with 10,000 puzzles across five levels, from Easy to Diabolical. No ads, no accounts, and it works offline.
 
 - Five levels, each graded by the techniques a puzzle needs
 - Notes, number lock and undo
